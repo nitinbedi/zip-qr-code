@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.png
+qrcodes/
+test_qrcodes/
